@@ -1,10 +1,39 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My GitHub Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
 </head>
 <body>
-    <h1>Hello from GitHub Pages 🚀</h1>
-    <p>This is my first website!</p>
+    <header>
+        <h1>💹 Live Crypto Dashboard</h1>
+        <p>Powered by CoinGecko API & Plotly.js</p>
+    </header>
+
+    <main>
+        <section class="price-section">
+            <div class="card">
+                <h2>Bitcoin (BTC)</h2>
+                <p id="btc-price">Loading...</p>
+            </div>
+            <div class="card">
+                <h2>Ethereum (ETH)</h2>
+                <p id="eth-price">Loading...</p>
+            </div>
+        </section>
+
+        <section>
+            <div id="chart" class="chart-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Data from CoinGecko API — Updated every minute</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
